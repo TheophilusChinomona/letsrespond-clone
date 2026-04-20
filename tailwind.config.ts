@@ -9,8 +9,17 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        cream: "#f0eccd",
+        "dark-gray": "#66655c",
+        orange: "#ffa33e",
+        "accent-orange": "#ffa034",
+        green: "#6eba01",
+        blue: "#2ea3f2",
+        "light-gray": "#e8e8e8",
+      },
+      fontFamily: {
+        sans: ["Open Sans", "sans-serif"],
+        heading: ["Montserrat", "sans-serif"],
       },
     },
   },

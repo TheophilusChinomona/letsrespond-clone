@@ -2,26 +2,189 @@
 @tailwind components;
 @tailwind utilities;
 
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@300;400;600;700&display=swap');
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --cream: #f0eccd;
+  --dark-gray: #66655c;
+  --orange: #ffa33e;
+  --accent-orange: #ffa034;
+  --green: #6eba01;
+  --blue: #2ea3f2;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  box-sizing: border-box;
 }
 
 body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Open Sans', sans-serif;
+  background-color: var(--cream);
+  color: #666;
+  margin: 0;
+  padding: 0;
 }
 
-@layer utilities {
-  .text-balance {
-    text-wrap: balance;
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Montserrat', sans-serif;
+  color: #1f1f1f;
+}
+
+/* Header styles */
+.site-header {
+  background-color: var(--dark-gray);
+}
+
+.site-header nav a {
+  color: var(--orange);
+  text-decoration: none;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: color 0.2s;
+}
+
+.site-header nav a:hover {
+  color: #fff;
+}
+
+/* Hero section */
+.hero-section {
+  background: linear-gradient(135deg, #f27538 0%, #ffa034 100%);
+  color: white;
+  padding: 60px 0;
+}
+
+/* Feature cards */
+.feature-card {
+  background: white;
+  border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+  overflow: hidden;
+}
+
+.feature-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+/* Sector cards */
+.sector-card {
+  background: white;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.sector-card:hover {
+  transform: translateY(-4px);
+}
+
+/* Tables */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.data-table th,
+.data-table td {
+  border: 1px solid #ddd;
+  padding: 10px 14px;
+  text-align: left;
+}
+
+.data-table th {
+  background-color: var(--dark-gray);
+  color: white;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+}
+
+.data-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+/* Footer */
+.site-footer {
+  background-color: var(--dark-gray);
+  color: #ccc;
+}
+
+/* Orange button */
+.btn-orange, .btn-green {
+  background-color: var(--green);
+  color: white;
+  padding: 12px 24px;
+  border-radius: 4px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 14px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-orange, .btn-green:hover {
+  background-color: #5da301;
+}
+
+/* Link color - matches original */
+a:not(.site-header a):not(.btn-orange):not(.btn-green) {
+  color: #f27538;
+}
+
+a:hover:not(.site-header a):not(.btn-orange):not(.btn-green) {
+  color: #d4632e;
+}
+
+/* Section title underline */
+.section-title-underline {
+  width: 60px;
+  height: 3px;
+  background-color: var(--accent-orange);
+  margin-top: 8px;
+}
+
+/* Placeholder image */
+.placeholder-img {
+  background-color: #ddd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #999;
+  font-size: 14px;
+}
+
+/* Map placeholder */
+.map-placeholder {
+  background-color: #e8e4d0;
+  border: 2px solid #ccc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+}
+
+/* Rotate message */
+.rotate-message {
+  display: none;
+}
+
+@media screen and (max-width: 768px) {
+  .rotate-message {
+    display: block;
+    background-color: var(--accent-orange);
+    color: white;
+    text-align: center;
+    padding: 12px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
   }
 }
