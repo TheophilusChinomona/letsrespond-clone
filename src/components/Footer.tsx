@@ -2,72 +2,77 @@ import Link from "next/link";
 
 export default function Footer() {
   return (
-    <footer className="site-footer mt-16">
-      <div className="max-w-7xl mx-auto px-4 py-12">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          {/* About */}
-          <div>
-            <h3 className="text-white font-heading font-bold text-lg mb-4">
+    <footer className="site-footer">
+      <div className="max-w-7xl mx-auto px-4 md:px-6 py-12 md:py-16">
+        {/* Editorial layout: asymmetric, not a grid */}
+        <div className="flex flex-col md:flex-row md:gap-16">
+          {/* Main about block — takes more space */}
+          <div className="md:w-2/5 mb-8 md:mb-0">
+            <h3 className="font-serif font-bold text-xl text-white mb-4">
               Lets Respond Toolkit
             </h3>
-            <p className="text-gray-300 text-sm leading-relaxed">
-              The Local Government Climate Change Support Program (LGCCSP) provides stakeholders with information and tools to respond to climate change at the local level in South Africa.
+            <p className="text-sm leading-relaxed text-white/70 max-w-sm mb-6">
+              The Local Government Climate Change Support Program (LGCCSP)
+              provides stakeholders with information and tools to respond to
+              climate change at the local level in South Africa.
+            </p>
+            <p className="text-xs text-white/40">
+              A partnership between the Department of Environmental Affairs,
+              GIZ GmbH, and SALGA.
             </p>
           </div>
 
-          {/* Quick Links */}
-          <div>
-            <h3 className="text-white font-heading font-bold text-lg mb-4">
-              Quick Links
-            </h3>
-            <ul className="space-y-2">
-              <li>
-                <Link href="/" className="text-orange hover:text-white text-sm transition-colors">
-                  Home
-                </Link>
-              </li>
-              <li>
-                <Link href="/climate-change" className="text-orange hover:text-white text-sm transition-colors">
-                  Climate Change
-                </Link>
-              </li>
-              <li>
-                <Link href="/municipalities" className="text-orange hover:text-white text-sm transition-colors">
-                  Municipalities
-                </Link>
-              </li>
-              <li>
-                <Link href="/sectors" className="text-orange hover:text-white text-sm transition-colors">
-                  Sectors
-                </Link>
-              </li>
-              <li>
-                <Link href="/resources" className="text-orange hover:text-white text-sm transition-colors">
-                  Resources
-                </Link>
-              </li>
+          {/* Navigation column */}
+          <div className="md:w-1/5 mb-8 md:mb-0">
+            <h4 className="text-xs font-sans font-semibold uppercase tracking-widest text-white/50 mb-4">
+              Navigate
+            </h4>
+            <ul className="space-y-2.5">
+              {[
+                { href: "/", label: "Home" },
+                { href: "/climate-change", label: "Climate Change" },
+                { href: "/municipalities", label: "Municipalities" },
+                { href: "/sectors", label: "Sectors" },
+                { href: "/resources", label: "Resources" },
+              ].map((link) => (
+                <li key={link.href}>
+                  <Link
+                    href={link.href}
+                    className="text-sm text-white/70 hover:text-amber transition-colors"
+                  >
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
             </ul>
           </div>
 
-          {/* Partners */}
-          <div>
-            <h3 className="text-white font-heading font-bold text-lg mb-4">
-              Partners
-            </h3>
-            <p className="text-gray-300 text-sm leading-relaxed mb-2">
-              A partnership between:
+          {/* Program info column */}
+          <div className="md:w-2/5">
+            <h4 className="text-xs font-sans font-semibold uppercase tracking-widest text-white/50 mb-4">
+              About the Program
+            </h4>
+            <p className="text-sm leading-relaxed text-white/70 mb-4">
+              The LGCCSP is a collaborative initiative between South Africa&apos;s
+              Department of Environmental Affairs (DEA) and the Deutsche
+              Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH.
             </p>
-            <ul className="text-gray-300 text-sm space-y-1">
-              <li>Department of Environmental Affairs</li>
-              <li>GIZ GmbH</li>
-              <li>SALGA</li>
-            </ul>
+            <p className="text-sm leading-relaxed text-white/70">
+              Its primary purpose is to provide stakeholders with information
+              and tools to respond to climate change at the local government
+              level in South Africa.
+            </p>
           </div>
         </div>
 
-        <div className="border-t border-gray-600 mt-8 pt-8 text-center">
-          <p className="text-gray-400 text-sm">
-            © {new Date().getFullYear()} Lets Respond Toolkit. Local Government Climate Change Support Program.
+        {/* Bottom bar */}
+        <div className="mt-12 pt-6 border-t border-white/10 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3">
+          <p className="text-xs text-white/40">
+            &copy; {new Date().getFullYear()} Lets Respond Toolkit. Local
+            Government Climate Change Support Program.
+          </p>
+          <p className="text-xs text-white/30">
+            Department of Environmental Affairs, Republic of South Africa
           </p>
         </div>
       </div>

@@ -5,36 +5,58 @@ export default function Downloads() {
     <div>
       {/* Hero */}
       <section className="hero-section">
-        <div className="max-w-7xl mx-auto px-4 text-center">
-          <h1 className="font-heading font-bold text-3xl md:text-5xl mb-4">
-            Downloads
-          </h1>
-          <p className="text-lg text-gray-200 max-w-3xl mx-auto">
-            Response plan templates, presentations, and other resources available for download.
-          </p>
+        <div className="max-w-7xl mx-auto px-4 md:px-6">
+          <div className="max-w-2xl">
+            <p className="section-label text-white/50 mb-4">Library</p>
+            <h1 className="font-serif font-bold text-4xl md:text-5xl mb-4 leading-tight">
+              Downloads
+            </h1>
+            <p className="text-lg text-white/80 max-w-xl leading-relaxed">
+              Response plan templates, presentations, and other resources
+              available for download.
+            </p>
+          </div>
         </div>
       </section>
 
-      {/* Downloads */}
-      <section className="py-16 bg-cream">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+      {/* Downloads — list layout */}
+      <section className="py-16 md:py-20" style={{ backgroundColor: "var(--clr-cream)" }}>
+        <div className="max-w-7xl mx-auto px-4 md:px-6">
+          <div className="max-w-prose">
+            <p className="section-label mb-3">Documents</p>
+            <h2 className="font-serif font-bold text-3xl mb-2">
+              Available downloads
+            </h2>
+            <div className="section-accent mb-8" />
+
             {/* Response Plan Templates */}
-            <div className="feature-card p-6">
-              <h3 className="font-heading font-bold text-xl text-dark-gray mb-4">
+            <div className="py-5 border-t" style={{ borderColor: "var(--clr-neutral-200)" }}>
+              <h3
+                className="font-serif font-semibold text-lg mb-2"
+                style={{ color: "var(--clr-neutral-800)" }}
+              >
                 Response Plan Templates
               </h3>
-              <p className="text-gray-600 mb-4">
-                Templates that can be used as a starting point to develop a municipal climate change response plan.
+              <p className="text-sm mb-3" style={{ color: "var(--clr-neutral-500)" }}>
+                Templates that can be used as a starting point to develop a
+                municipal climate change response plan.
               </p>
               <ul className="space-y-2">
                 <li>
-                  <a href="#" className="text-orange hover:underline font-semibold text-sm">
+                  <a
+                    href="#"
+                    className="text-sm font-semibold"
+                    style={{ color: "var(--clr-forest-light)" }}
+                  >
                     Municipal Climate Change Response Plan Template →
                   </a>
                 </li>
                 <li>
-                  <a href="#" className="text-orange hover:underline font-semibold text-sm">
+                  <a
+                    href="#"
+                    className="text-sm font-semibold"
+                    style={{ color: "var(--clr-forest-light)" }}
+                  >
                     Climate Change Response Plan Summary Template →
                   </a>
                 </li>
@@ -42,21 +64,33 @@ export default function Downloads() {
             </div>
 
             {/* Presentations */}
-            <div className="feature-card p-6">
-              <h3 className="font-heading font-bold text-xl text-dark-gray mb-4">
+            <div className="py-5 border-t" style={{ borderColor: "var(--clr-neutral-200)" }}>
+              <h3
+                className="font-serif font-semibold text-lg mb-2"
+                style={{ color: "var(--clr-neutral-800)" }}
+              >
                 Presentations
               </h3>
-              <p className="text-gray-600 mb-4">
-                Presentations that can be used for training and awareness purposes.
+              <p className="text-sm mb-3" style={{ color: "var(--clr-neutral-500)" }}>
+                Presentations that can be used for training and awareness
+                purposes.
               </p>
               <ul className="space-y-2">
                 <li>
-                  <a href="#" className="text-orange hover:underline font-semibold text-sm">
+                  <a
+                    href="#"
+                    className="text-sm font-semibold"
+                    style={{ color: "var(--clr-forest-light)" }}
+                  >
                     Stakeholder Engagement Presentation →
                   </a>
                 </li>
                 <li>
-                  <a href="#" className="text-orange hover:underline font-semibold text-sm">
+                  <a
+                    href="#"
+                    className="text-sm font-semibold"
+                    style={{ color: "var(--clr-forest-light)" }}
+                  >
                     Introduction to Climate Change →
                   </a>
                 </li>
@@ -64,21 +98,32 @@ export default function Downloads() {
             </div>
 
             {/* Templates */}
-            <div className="feature-card p-6">
-              <h3 className="font-heading font-bold text-xl text-dark-gray mb-4">
+            <div className="py-5 border-t" style={{ borderColor: "var(--clr-neutral-200)" }}>
+              <h3
+                className="font-serif font-semibold text-lg mb-2"
+                style={{ color: "var(--clr-neutral-800)" }}
+              >
                 Templates
               </h3>
-              <p className="text-gray-600 mb-4">
+              <p className="text-sm mb-3" style={{ color: "var(--clr-neutral-500)" }}>
                 Various templates for planning and documentation.
               </p>
               <ul className="space-y-2">
                 <li>
-                  <a href="#" className="text-orange hover:underline font-semibold text-sm">
+                  <a
+                    href="#"
+                    className="text-sm font-semibold"
+                    style={{ color: "var(--clr-forest-light)" }}
+                  >
                     Stakeholder Consultation Plan Template →
                   </a>
                 </li>
                 <li>
-                  <a href="#" className="text-orange hover:underline font-semibold text-sm">
+                  <a
+                    href="#"
+                    className="text-sm font-semibold"
+                    style={{ color: "var(--clr-forest-light)" }}
+                  >
                     Stakeholder Database Template →
                   </a>
                 </li>
@@ -86,16 +131,25 @@ export default function Downloads() {
             </div>
 
             {/* Guidelines */}
-            <div className="feature-card p-6">
-              <h3 className="font-heading font-bold text-xl text-dark-gray mb-4">
+            <div className="py-5 border-t" style={{ borderColor: "var(--clr-neutral-200)" }}>
+              <h3
+                className="font-serif font-semibold text-lg mb-2"
+                style={{ color: "var(--clr-neutral-800)" }}
+              >
                 Guidelines
               </h3>
-              <p className="text-gray-600 mb-4">
+              <p className="text-sm mb-3" style={{ color: "var(--clr-neutral-500)" }}>
                 Guidelines and manuals for climate change planning.
               </p>
               <ul className="space-y-2">
                 <li>
-                  <a href="https://letsrespondtoolkit.org/wp-content/uploads/2021/09/Municipal-climate-finance-training-guideline.pdf" className="text-orange hover:underline font-semibold text-sm" target="_blank" rel="noopener noreferrer">
+                  <a
+                    href="https://letsrespondtoolkit.org/wp-content/uploads/2021/09/Municipal-climate-finance-training-guideline.pdf"
+                    className="text-sm font-semibold"
+                    style={{ color: "var(--clr-forest-light)" }}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
                     Climate Finance Manual →
                   </a>
                 </li>
@@ -106,9 +160,13 @@ export default function Downloads() {
       </section>
 
       {/* Back */}
-      <section className="py-8 bg-white">
-        <div className="max-w-7xl mx-auto px-4 text-center">
-          <Link href="/resources" className="btn-orange">
+      <section className="py-8" style={{ backgroundColor: "var(--clr-neutral-50)" }}>
+        <div className="max-w-7xl mx-auto px-4 md:px-6">
+          <Link
+            href="/resources"
+            className="text-sm font-semibold"
+            style={{ color: "var(--clr-forest-light)" }}
+          >
             ← Back to Resources
           </Link>
         </div>

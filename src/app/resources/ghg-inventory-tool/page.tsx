@@ -5,63 +5,114 @@ export default function GHGInventory() {
     <div>
       {/* Hero */}
       <section className="hero-section">
-        <div className="max-w-7xl mx-auto px-4 text-center">
-          <h1 className="font-heading font-bold text-3xl md:text-5xl mb-4">
-            Greenhouse Gas Inventory Tool
-          </h1>
-          <p className="text-lg text-gray-200 max-w-3xl mx-auto">
-            Tools for calculating municipal greenhouse gas emissions inventories.
-          </p>
+        <div className="max-w-7xl mx-auto px-4 md:px-6">
+          <div className="max-w-2xl">
+            <p className="section-label text-white/50 mb-4">Tool</p>
+            <h1 className="font-serif font-bold text-4xl md:text-5xl mb-4 leading-tight">
+              Greenhouse Gas Inventory Tool
+            </h1>
+            <p className="text-lg text-white/80 max-w-xl leading-relaxed">
+              Tools for calculating municipal greenhouse gas emissions
+              inventories.
+            </p>
+          </div>
         </div>
       </section>
 
       {/* Content */}
-      <section className="py-16 bg-cream">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="max-w-4xl mx-auto">
-            <div className="text-center mb-8">
-              <h2 className="font-heading font-bold text-3xl text-dark-gray mb-2">
-                About the GHG Inventory Tool
-              </h2>
-              <div className="section-title-underline mx-auto"></div>
-            </div>
-            <p className="text-gray-700 leading-relaxed mb-8">
-              The Greenhouse Gas Inventory Tool helps municipalities calculate their greenhouse gas emissions across different sectors. This is an important first step in understanding a municipality&apos;s contribution to climate change and identifying opportunities for emissions reduction.
+      <section className="py-16 md:py-20" style={{ backgroundColor: "var(--clr-cream)" }}>
+        <div className="max-w-7xl mx-auto px-4 md:px-6">
+          <div className="max-w-prose">
+            <p className="section-label mb-3">About</p>
+            <h2 className="font-serif font-bold text-3xl mb-2">
+              About the GHG Inventory Tool
+            </h2>
+            <div className="section-accent mb-6" />
+            <p className="leading-relaxed mb-8" style={{ color: "var(--clr-neutral-600)" }}>
+              The Greenhouse Gas Inventory Tool helps municipalities calculate
+              their greenhouse gas emissions across different sectors. This is
+              an important first step in understanding a municipality&apos;s
+              contribution to climate change and identifying opportunities for
+              emissions reduction.
             </p>
 
             {/* Tool placeholder */}
-            <div className="map-placeholder rounded mb-8" style={{ minHeight: '400px' }}>
+            <div
+              className="map-placeholder rounded mb-8"
+              style={{ minHeight: "400px" }}
+            >
               <div className="text-center">
-                <svg className="w-16 h-16 mx-auto text-gray-400 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+                <svg
+                  className="w-12 h-12 mx-auto mb-3"
+                  style={{ color: "var(--clr-neutral-300)" }}
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={1}
+                    d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"
+                  />
                 </svg>
-                <p className="text-gray-500 font-semibold">GHG Inventory Tool</p>
-                <p className="text-gray-400 text-sm">Embedded tool placeholder</p>
+                <p
+                  className="font-semibold text-sm"
+                  style={{ color: "var(--clr-neutral-500)" }}
+                >
+                  GHG Inventory Tool
+                </p>
+                <p
+                  className="text-xs mt-1"
+                  style={{ color: "var(--clr-neutral-400)" }}
+                >
+                  Embedded tool placeholder
+                </p>
               </div>
             </div>
 
             {/* Sectors covered */}
-            <div className="feature-card p-6">
-              <h3 className="font-heading font-bold text-xl text-dark-gray mb-4">
-                Emission Sectors Covered
-              </h3>
-              <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
-                {["Energy", "Transport", "Waste", "Industrial Processes", "Agriculture", "Land Use Change"].map((sector) => (
-                  <div key={sector} className="flex items-center gap-2">
-                    <span className="text-green">•</span>
-                    <span className="text-gray-700">{sector}</span>
-                  </div>
-                ))}
-              </div>
+            <h3
+              className="font-serif font-semibold text-lg mb-4"
+              style={{ color: "var(--clr-neutral-800)" }}
+            >
+              Emission Sectors Covered
+            </h3>
+            <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
+              {[
+                "Energy",
+                "Transport",
+                "Waste",
+                "Industrial Processes",
+                "Agriculture",
+                "Land Use Change",
+              ].map((sector) => (
+                <div
+                  key={sector}
+                  className="flex items-center gap-2 py-2"
+                >
+                  <span
+                    className="w-1.5 h-1.5 rounded-full flex-shrink-0"
+                    style={{ backgroundColor: "var(--clr-forest-light)" }}
+                  />
+                  <span className="text-sm" style={{ color: "var(--clr-neutral-700)" }}>
+                    {sector}
+                  </span>
+                </div>
+              ))}
             </div>
           </div>
         </div>
       </section>
 
       {/* Back */}
-      <section className="py-8 bg-white">
-        <div className="max-w-7xl mx-auto px-4 text-center">
-          <Link href="/resources" className="btn-orange">
+      <section className="py-8" style={{ backgroundColor: "var(--clr-neutral-50)" }}>
+        <div className="max-w-7xl mx-auto px-4 md:px-6">
+          <Link
+            href="/resources"
+            className="text-sm font-semibold"
+            style={{ color: "var(--clr-forest-light)" }}
+          >
             ← Back to Resources
           </Link>
         </div>

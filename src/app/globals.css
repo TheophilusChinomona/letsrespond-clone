@@ -2,89 +2,176 @@
 @tailwind components;
 @tailwind utilities;
 
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@300;400;600;700&display=swap');
+/* ─────────────────────────────────────────────
+   Design System — Lets Respond Toolkit
+   South African Government Climate Change Toolkit
+   ───────────────────────────────────────────── */
 
 :root {
-  --cream: #f0eccd;
-  --dark-gray: #66655c;
-  --orange: #ffa33e;
-  --accent-orange: #ffa034;
-  --green: #6eba01;
-  --blue: #2ea3f2;
+  /* OKLCH Color Palette */
+  --clr-cream: oklch(0.94 0.02 110);
+  --clr-cream-deep: oklch(0.90 0.03 110);
+  --clr-cream-dark: oklch(0.85 0.04 110);
+
+  --clr-forest: oklch(0.35 0.06 145);
+  --clr-forest-light: oklch(0.45 0.07 145);
+  --clr-forest-muted: oklch(0.50 0.05 145);
+
+  --clr-earth: oklch(0.38 0.04 60);
+  --clr-earth-warm: oklch(0.45 0.06 55);
+  --clr-earth-light: oklch(0.55 0.05 55);
+
+  --clr-olive: oklch(0.42 0.03 110);
+  --clr-olive-light: oklch(0.52 0.03 110);
+
+  --clr-amber: oklch(0.65 0.14 70);
+  --clr-amber-deep: oklch(0.55 0.13 65);
+
+  --clr-teal: oklch(0.55 0.08 185);
+  --clr-teal-muted: oklch(0.50 0.06 185);
+
+  /* Tinted neutrals */
+  --clr-neutral-50: oklch(0.97 0.005 110);
+  --clr-neutral-100: oklch(0.93 0.01 110);
+  --clr-neutral-200: oklch(0.87 0.015 110);
+  --clr-neutral-300: oklch(0.78 0.02 110);
+  --clr-neutral-400: oklch(0.65 0.02 110);
+  --clr-neutral-500: oklch(0.55 0.02 110);
+  --clr-neutral-600: oklch(0.45 0.02 110);
+  --clr-neutral-700: oklch(0.38 0.02 110);
+  --clr-neutral-800: oklch(0.30 0.02 110);
+  --clr-neutral-900: oklch(0.22 0.015 110);
 }
 
 * {
   box-sizing: border-box;
 }
 
+/* ── Typography ─────────────────────────────── */
+
 body {
-  font-family: 'Open Sans', sans-serif;
-  background-color: var(--cream);
-  color: #666;
+  font-family: "Source Sans 3", system-ui, sans-serif;
+  background-color: var(--clr-cream);
+  color: var(--clr-neutral-700);
   margin: 0;
   padding: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-size: 1rem;
+  line-height: 1.7;
 }
 
-h1, h2, h3, h4, h5, h6 {
-  font-family: 'Montserrat', sans-serif;
-  color: #1f1f1f;
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Source Serif 4", Georgia, serif;
+  color: var(--clr-forest);
+  line-height: 1.3;
+  letter-spacing: -0.01em;
 }
 
-/* Header styles */
+h1 {
+  font-size: clamp(2rem, 3vw + 1rem, 3rem);
+  font-weight: 700;
+}
+
+h2 {
+  font-size: clamp(1.75rem, 2vw + 1rem, 2.25rem);
+  font-weight: 600;
+}
+
+h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+/* Body copy width constraint */
+.prose-body {
+  max-width: 68ch;
+}
+
+/* ── Focus indicators ───────────────────────── */
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--clr-amber);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* ── Header ─────────────────────────────────── */
+
 .site-header {
-  background-color: var(--dark-gray);
+  background-color: var(--clr-forest);
+  border-bottom: 3px solid var(--clr-earth-warm);
 }
 
 .site-header nav a {
-  color: var(--orange);
+  color: oklch(0.90 0.02 110);
   text-decoration: none;
-  font-family: 'Montserrat', sans-serif;
-  font-weight: 600;
-  font-size: 14px;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
-  transition: color 0.2s;
+  font-family: "Source Sans 3", sans-serif;
+  font-weight: 500;
+  font-size: 0.9rem;
+  letter-spacing: 0.02em;
+  transition: color 0.15s ease-out;
 }
 
 .site-header nav a:hover {
-  color: #fff;
+  color: var(--clr-amber);
 }
 
-/* Hero section */
+.site-header nav a[aria-current="page"] {
+  color: var(--clr-amber);
+  border-bottom: 2px solid var(--clr-amber);
+}
+
+/* ── Hero ───────────────────────────────────── */
+
 .hero-section {
-  background: linear-gradient(135deg, #f27538 0%, #ffa034 100%);
-  color: white;
-  padding: 60px 0;
+  background: linear-gradient(
+    165deg,
+    oklch(0.28 0.05 145) 0%,
+    oklch(0.32 0.06 145) 40%,
+    oklch(0.35 0.05 90) 70%,
+    oklch(0.38 0.04 60) 100%
+  );
+  color: oklch(0.95 0.01 110);
+  padding: 64px 0;
 }
 
-/* Feature cards */
+/* ── Cards ──────────────────────────────────── */
+
 .feature-card {
   background: white;
-  border-radius: 4px;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-  transition: transform 0.2s, box-shadow 0.2s;
+  border: 1px solid var(--clr-neutral-200);
+  transition: border-color 0.2s ease-out, box-shadow 0.2s ease-out;
   overflow: hidden;
 }
 
 .feature-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  border-color: var(--clr-neutral-300);
+  box-shadow: 0 4px 16px oklch(0 0 0 / 0.06);
 }
 
-/* Sector cards */
+/* ── Sector cards ───────────────────────────── */
+
 .sector-card {
   background: white;
-  border-radius: 4px;
+  border: 1px solid var(--clr-neutral-200);
   overflow: hidden;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-  transition: transform 0.2s;
+  transition: border-color 0.2s ease-out, box-shadow 0.2s ease-out;
 }
 
 .sector-card:hover {
-  transform: translateY(-4px);
+  border-color: var(--clr-neutral-300);
+  box-shadow: 0 4px 16px oklch(0 0 0 / 0.06);
 }
 
-/* Tables */
+/* ── Tables ─────────────────────────────────── */
+
 .data-table {
   width: 100%;
   border-collapse: collapse;
@@ -92,87 +179,163 @@ h1, h2, h3, h4, h5, h6 {
 
 .data-table th,
 .data-table td {
-  border: 1px solid #ddd;
+  border: 1px solid var(--clr-neutral-200);
   padding: 10px 14px;
   text-align: left;
 }
 
 .data-table th {
-  background-color: var(--dark-gray);
-  color: white;
-  font-family: 'Montserrat', sans-serif;
+  background-color: var(--clr-forest);
+  color: oklch(0.95 0.01 110);
+  font-family: "Source Sans 3", sans-serif;
   font-weight: 600;
+  font-size: 0.875rem;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
 }
 
 .data-table tr:nth-child(even) {
-  background-color: #f9f9f9;
+  background-color: var(--clr-neutral-50);
 }
 
-/* Footer */
+/* ── Footer ─────────────────────────────────── */
+
 .site-footer {
-  background-color: var(--dark-gray);
-  color: #ccc;
+  background-color: var(--clr-forest);
+  color: oklch(0.85 0.015 110);
+  border-top: 3px solid var(--clr-earth-warm);
 }
 
-/* Orange button */
-.btn-orange, .btn-green {
-  background-color: var(--green);
-  color: white;
-  padding: 12px 24px;
-  border-radius: 4px;
-  font-family: 'Montserrat', sans-serif;
+.site-footer a {
+  color: var(--clr-amber);
+  transition: color 0.15s ease-out;
+}
+
+.site-footer a:hover {
+  color: oklch(0.85 0.12 70);
+}
+
+/* ── Buttons ────────────────────────────────── */
+
+.btn-primary {
+  background-color: var(--clr-forest-light);
+  color: oklch(0.95 0.01 110);
+  padding: 10px 24px;
+  font-family: "Source Sans 3", sans-serif;
   font-weight: 600;
-  text-transform: uppercase;
-  font-size: 14px;
+  font-size: 0.9rem;
+  letter-spacing: 0.02em;
   border: none;
   cursor: pointer;
-  transition: background-color 0.2s;
+  transition: background-color 0.15s ease-out, transform 0.1s ease-out;
   text-decoration: none;
   display: inline-block;
 }
 
-.btn-orange, .btn-green:hover {
-  background-color: #5da301;
+.btn-primary:hover {
+  background-color: var(--clr-forest);
+  transform: translateY(-1px);
 }
 
-/* Link color - matches original */
-a:not(.site-header a):not(.btn-orange):not(.btn-green) {
-  color: #f27538;
+.btn-primary:active {
+  transform: translateY(0);
 }
 
-a:hover:not(.site-header a):not(.btn-orange):not(.btn-green) {
-  color: #d4632e;
+.btn-secondary {
+  background-color: transparent;
+  color: oklch(0.95 0.01 110);
+  padding: 10px 24px;
+  font-family: "Source Sans 3", sans-serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  letter-spacing: 0.02em;
+  border: 2px solid oklch(0.80 0.02 110);
+  cursor: pointer;
+  transition: border-color 0.15s ease-out, background-color 0.15s ease-out;
+  text-decoration: none;
+  display: inline-block;
 }
 
-/* Section title underline */
-.section-title-underline {
-  width: 60px;
+.btn-secondary:hover {
+  border-color: var(--clr-amber);
+  background-color: oklch(0.40 0.06 145 / 0.2);
+}
+
+/* Dark-background CTA buttons */
+.btn-amber {
+  background-color: var(--clr-amber);
+  color: var(--clr-forest);
+  padding: 10px 24px;
+  font-family: "Source Sans 3", sans-serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  letter-spacing: 0.02em;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease-out, transform 0.1s ease-out;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-amber:hover {
+  background-color: oklch(0.70 0.14 70);
+  transform: translateY(-1px);
+}
+
+/* ── Links ──────────────────────────────────── */
+
+a:not(.site-header a):not(.site-footer a):not(.btn-primary):not(.btn-secondary):not(.btn-amber) {
+  color: var(--clr-forest-light);
+  transition: color 0.15s ease-out;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+a:not(.site-header a):not(.site-footer a):not(.btn-primary):not(.btn-secondary):not(.btn-amber):hover {
+  color: var(--clr-forest);
+}
+
+/* ── Section labels ─────────────────────────── */
+
+.section-label {
+  font-family: "Source Sans 3", sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--clr-olive-light);
+}
+
+/* ── Section divider accent ─────────────────── */
+
+.section-accent {
+  width: 48px;
   height: 3px;
-  background-color: var(--accent-orange);
-  margin-top: 8px;
+  background-color: var(--clr-amber);
 }
 
-/* Placeholder image */
+/* ── Placeholder imagery ────────────────────── */
+
 .placeholder-img {
-  background-color: #ddd;
+  background-color: var(--clr-neutral-100);
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #999;
-  font-size: 14px;
+  color: var(--clr-neutral-400);
+  font-size: 0.875rem;
 }
 
-/* Map placeholder */
 .map-placeholder {
-  background-color: #e8e4d0;
-  border: 2px solid #ccc;
+  background-color: var(--clr-neutral-50);
+  border: 1px solid var(--clr-neutral-200);
   display: flex;
   align-items: center;
   justify-content: center;
   min-height: 400px;
 }
 
-/* Rotate message */
+/* ── Rotate message (mobile) ───────────────── */
+
 .rotate-message {
   display: none;
 }
@@ -180,11 +343,24 @@ a:hover:not(.site-header a):not(.btn-orange):not(.btn-green) {
 @media screen and (max-width: 768px) {
   .rotate-message {
     display: block;
-    background-color: var(--accent-orange);
-    color: white;
+    background-color: var(--clr-amber);
+    color: var(--clr-forest);
     text-align: center;
     padding: 12px;
-    font-family: 'Montserrat', sans-serif;
+    font-family: "Source Sans 3", sans-serif;
     font-weight: 600;
+    font-size: 0.875rem;
+  }
+}
+
+/* ── Reduced motion ─────────────────────────── */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }

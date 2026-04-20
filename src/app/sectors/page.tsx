@@ -4,37 +4,41 @@ const sectors = [
   {
     name: "Agriculture",
     href: "/sectors/agriculture",
-    color: "#6eba01",
-    description: "Climate impacts on crops, livestock, forestry and food security.",
+    color: "var(--clr-forest-light)",
+    description:
+      "Climate impacts on crops, livestock, forestry and food security.",
   },
   {
     name: "Coastal and Marine",
     href: "/sectors/coastal-and-marine",
-    color: "#2ea3f2",
-    description: "Sea level rise, coastal erosion, estuaries and marine ecosystems.",
+    color: "var(--clr-teal)",
+    description:
+      "Sea level rise, coastal erosion, estuaries and marine ecosystems.",
   },
   {
     name: "Disaster, Infrastructure and Human Settlements",
     href: "/sectors/human-settlements",
-    color: "#ffa034",
-    description: "Floods, droughts, infrastructure resilience and settlement planning.",
+    color: "var(--clr-amber-deep)",
+    description:
+      "Floods, droughts, infrastructure resilience and settlement planning.",
   },
   {
     name: "Biodiversity and Ecosystems",
     href: "/sectors/biodiversity-and-environment",
-    color: "#66655c",
-    description: "Biomes, ecoregions, threatened ecosystems and conservation.",
+    color: "var(--clr-olive)",
+    description:
+      "Biomes, ecoregions, threatened ecosystems and conservation.",
   },
   {
     name: "Water",
     href: "/sectors/water",
-    color: "#2ea3f2",
+    color: "var(--clr-teal-muted)",
     description: "Water resources, catchments, hydrology and water security.",
   },
   {
     name: "Human Health",
     href: "/sectors/human-health",
-    color: "#e74c3c",
+    color: "var(--clr-earth-warm)",
     description: "Heat stress, malaria, air quality and health system impacts.",
   },
 ];
@@ -44,86 +48,141 @@ export default function Sectors() {
     <div>
       {/* Hero */}
       <section className="hero-section">
-        <div className="max-w-7xl mx-auto px-4 text-center">
-          <h1 className="font-heading font-bold text-3xl md:text-5xl mb-4">
-            Sectors
-          </h1>
-          <p className="text-lg text-gray-200 max-w-3xl mx-auto">
-            Climate change impacts on different sectors in different ways. Click on a sector below to learn more.
-          </p>
+        <div className="max-w-7xl mx-auto px-4 md:px-6">
+          <div className="max-w-2xl">
+            <p className="section-label text-white/50 mb-4">
+              Vulnerability assessment
+            </p>
+            <h1 className="font-serif font-bold text-4xl md:text-5xl mb-4 leading-tight">
+              Sectors
+            </h1>
+            <p className="text-lg text-white/80 max-w-xl leading-relaxed">
+              Climate change impacts different sectors in different ways. Click
+              on a sector below to learn more.
+            </p>
+          </div>
         </div>
       </section>
 
-      {/* Sectors Grid */}
-      <section className="py-16 bg-cream">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      {/* Sectors — list layout, not grid */}
+      <section className="py-16 md:py-20" style={{ backgroundColor: "var(--clr-cream)" }}>
+        <div className="max-w-7xl mx-auto px-4 md:px-6">
+          <p className="section-label mb-3">Assessment sectors</p>
+          <h2 className="font-serif font-bold text-3xl mb-2">
+            Select a sector
+          </h2>
+          <div className="section-accent mb-8" />
+
+          <div className="space-y-0">
             {sectors.map((sector) => (
               <Link
                 key={sector.href}
                 href={sector.href}
-                className="sector-card group"
+                className="flex items-start gap-4 md:gap-6 py-5 border-b group transition-colors hover:bg-neutral-50 -mx-4 px-4"
+                style={{ borderColor: "var(--clr-neutral-200)" }}
               >
-                <div
-                  className="h-48 flex items-center justify-center"
+                <span
+                  className="w-3 h-3 rounded-full flex-shrink-0 mt-1.5"
                   style={{ backgroundColor: sector.color }}
-                >
-                  <svg className="w-20 h-20 text-white opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
-                  </svg>
-                </div>
-                <div className="p-6">
-                  <h3 className="font-heading font-bold text-xl text-dark-gray mb-2 group-hover:text-accent-orange transition-colors">
+                />
+                <div className="flex-1">
+                  <h3
+                    className="font-serif font-semibold text-lg mb-1 group-hover:underline"
+                    style={{ color: "var(--clr-neutral-800)" }}
+                  >
                     {sector.name}
                   </h3>
-                  <p className="text-gray-600 text-sm">
+                  <p className="text-sm" style={{ color: "var(--clr-neutral-500)" }}>
                     {sector.description}
                   </p>
-                  <span className="inline-block mt-4 text-orange font-semibold text-sm group-hover:underline">
-                    Learn More →
-                  </span>
                 </div>
+                <svg
+                  className="w-4 h-4 flex-shrink-0 mt-2 opacity-0 group-hover:opacity-100 transition-opacity"
+                  style={{ color: "var(--clr-neutral-400)" }}
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={2}
+                    d="M9 5l7 7-7 7"
+                  />
+                </svg>
               </Link>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Overview */}
-      <section className="py-16 bg-white">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="text-center mb-8">
-            <h2 className="font-heading font-bold text-3xl text-dark-gray mb-2">
+      {/* Framework overview */}
+      <section className="py-16 md:py-20" style={{ backgroundColor: "var(--clr-neutral-50)" }}>
+        <div className="max-w-7xl mx-auto px-4 md:px-6">
+          <div className="max-w-prose">
+            <p className="section-label mb-3">Process</p>
+            <h2 className="font-serif font-bold text-3xl mb-2">
               Vulnerability Assessment Framework
             </h2>
-            <div className="section-title-underline mx-auto"></div>
-          </div>
-          <div className="max-w-4xl mx-auto">
-            <p className="text-gray-700 leading-relaxed mb-8 text-center">
-              Each sector follows a structured 4-step vulnerability assessment process to identify climate risks and develop appropriate responses.
+            <div className="section-accent mb-6" />
+            <p className="leading-relaxed mb-8" style={{ color: "var(--clr-neutral-600)" }}>
+              Each sector follows a structured 4-step vulnerability assessment
+              process to identify climate risks and develop appropriate
+              responses.
             </p>
-            <div className="grid grid-cols-1 md:grid-cols-4 gap-4">
-              <div className="text-center p-4">
-                <div className="w-12 h-12 bg-green text-white rounded-full flex items-center justify-center font-heading font-bold text-xl mx-auto mb-3">1</div>
-                <h4 className="font-heading font-bold text-dark-gray mb-2">Indicators</h4>
-                <p className="text-gray-600 text-sm">Development of sector-specific climate change indicators</p>
+          </div>
+
+          {/* Horizontal steps instead of centered card grid */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            {[
+              {
+                num: "01",
+                title: "Indicators",
+                desc: "Development of sector-specific climate change indicators",
+                color: "var(--clr-forest-light)",
+              },
+              {
+                num: "02",
+                title: "Exposure",
+                desc: "Determine if specific climate impacts are relevant to your area",
+                color: "var(--clr-teal)",
+              },
+              {
+                num: "03",
+                title: "Sensitivity",
+                desc: "Rate the significance of the impact on local economy and livelihoods",
+                color: "var(--clr-amber-deep)",
+              },
+              {
+                num: "04",
+                title: "Adaptive Capacity",
+                desc: "Evaluate ability to adjust based on existing policies and resources",
+                color: "var(--clr-olive)",
+              },
+            ].map((step) => (
+              <div key={step.num} className="flex gap-3 items-start">
+                <span
+                  className="font-serif font-bold text-xl flex-shrink-0"
+                  style={{ color: step.color }}
+                >
+                  {step.num}
+                </span>
+                <div>
+                  <h4
+                    className="font-serif font-semibold text-sm mb-1"
+                    style={{ color: "var(--clr-neutral-800)" }}
+                  >
+                    {step.title}
+                  </h4>
+                  <p
+                    className="text-xs leading-relaxed"
+                    style={{ color: "var(--clr-neutral-500)" }}
+                  >
+                    {step.desc}
+                  </p>
+                </div>
               </div>
-              <div className="text-center p-4">
-                <div className="w-12 h-12 bg-blue text-white rounded-full flex items-center justify-center font-heading font-bold text-xl mx-auto mb-3">2</div>
-                <h4 className="font-heading font-bold text-dark-gray mb-2">Exposure</h4>
-                <p className="text-gray-600 text-sm">Determine if specific climate impacts are relevant to your area</p>
-              </div>
-              <div className="text-center p-4">
-                <div className="w-12 h-12 bg-accent-orange text-white rounded-full flex items-center justify-center font-heading font-bold text-xl mx-auto mb-3">3</div>
-                <h4 className="font-heading font-bold text-dark-gray mb-2">Sensitivity</h4>
-                <p className="text-gray-600 text-sm">Rate the significance of the impact on local economy and livelihoods</p>
-              </div>
-              <div className="text-center p-4">
-                <div className="w-12 h-12 bg-dark-gray text-white rounded-full flex items-center justify-center font-heading font-bold text-xl mx-auto mb-3">4</div>
-                <h4 className="font-heading font-bold text-dark-gray mb-2">Adaptive Capacity</h4>
-                <p className="text-gray-600 text-sm">Evaluate ability to adjust based on existing policies and resources</p>
-              </div>
-            </div>
+            ))}
           </div>
         </div>
       </section>
