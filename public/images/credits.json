@@ -1,0 +1,83 @@
+{
+  "generatedAt": "2026-04-24T13:46:07.298Z",
+  "model": "imagen-4.0-generate-001",
+  "source": "Google Gemini / Imagen",
+  "license": "AI-generated; no real persons, locations, or logos depicted",
+  "images": [
+    {
+      "file": "hero-main.jpg",
+      "prompt": "Wide aerial view of a South African landscape at golden hour: rolling grassland transitioning to township rooftops with solar panels, distant Drakensberg mountains, dramatic sky, warm golden light. Hopeful, resilient, civic mood. 16:9.",
+      "variant": "hero"
+    },
+    {
+      "file": "welcome-municipal.jpg",
+      "prompt": "Medium shot of a modern South African municipal civic building exterior, brick and glass, tree-lined avenue with jacaranda trees, bright daylight, clean composition with negative space at top for overlay.",
+      "variant": "wide"
+    },
+    {
+      "file": "featured-toolkit.jpg",
+      "prompt": "Overhead editorial flat-lay: open planning document, an annotated map of South Africa with provincial boundaries visible, a laptop showing a spreadsheet of climate indicators, a pen, morning light through a window. Blue-green and warm-earth tones.",
+      "variant": "wide"
+    },
+    {
+      "file": "resource-templates.jpg",
+      "prompt": "Close-up stack of printed planning documents on a wooden desk, a fountain pen resting on top, soft diffused window light, muted earth tones.",
+      "variant": "square"
+    },
+    {
+      "file": "resource-assessment.jpg",
+      "prompt": "Scientist's hands holding a clipboard next to a rain gauge in a South African veld at dawn, soft-focus background of grasses, documentary feel.",
+      "variant": "square"
+    },
+    {
+      "file": "resource-municipalities.jpg",
+      "prompt": "Aerial view of a small South African town showing district boundaries as faint cartographic overlay lines, golden-hour lighting, patchwork of fields and buildings.",
+      "variant": "square"
+    },
+    {
+      "file": "resource-stakeholder.jpg",
+      "prompt": "Top-down view of a roundtable meeting: hands gesturing over a printed map of South Africa, notebooks, coffee cups and a pitcher of water, no faces visible, editorial lighting.",
+      "variant": "square"
+    },
+    {
+      "file": "resource-other.jpg",
+      "prompt": "Library reading room corner with climate science reports stacked on a reading desk, bookshelves in soft focus, warm afternoon daylight through tall windows.",
+      "variant": "square"
+    },
+    {
+      "file": "sector-agriculture.jpg",
+      "prompt": "South African farmland: rows of maize in the Free State under a big dramatic sky, two workers as small silhouettes in the middle distance, golden light, classic agricultural landscape.",
+      "variant": "wide"
+    },
+    {
+      "file": "sector-coastal.jpg",
+      "prompt": "Cape Town coastline: waves meeting an eroded rocky cliff, Table Mountain silhouette in far distance, harbour infrastructure as small elements, overcast dramatic light, muted blue-grey tones.",
+      "variant": "wide"
+    },
+    {
+      "file": "sector-health.jpg",
+      "prompt": "Rural South African clinic exterior, single-storey brick building with a pitched tin roof, acacia tree in the foreground, bright afternoon daylight, no patients or faces visible, quiet clean mood.",
+      "variant": "wide"
+    },
+    {
+      "file": "sector-water.jpg",
+      "prompt": "Large dam wall with water flowing over the spillway, engineering infrastructure visible, scrubland and aloe plants surrounding, afternoon light, muted teal-green palette.",
+      "variant": "wide"
+    },
+    {
+      "file": "sector-biodiversity.jpg",
+      "prompt": "Fynbos wildflowers in full bloom in the Cape floral kingdom: proteas and ericas, soft morning light, macro-to-wide composition with blurred mountain in the background.",
+      "variant": "wide"
+    },
+    {
+      "file": "sector-settlements.jpg",
+      "prompt": "Aerial view of mixed formal and informal housing on the outskirts of Johannesburg: colourful rooftops, tree-lined streets, small green spaces, hopeful composition, late afternoon light.",
+      "variant": "wide"
+    },
+    {
+      "file": "cta-background.jpg",
+      "prompt": "Long-exposure photograph of stars over a Karoo landscape, silhouette of a lone acacia tree against a deep blue-green night sky with visible Milky Way, cinematic, very low light.",
+      "variant": "wide"
+    }
+  ]
+}

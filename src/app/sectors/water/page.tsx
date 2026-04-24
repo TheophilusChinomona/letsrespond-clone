@@ -4,7 +4,8 @@ export default function Water() {
   return (
     <SectorPage
       title="Water"
-      color="#2ea3f2"
+      color="oklch(0.48 0.06 195)"
+      image="/images/sector-water.jpg"
       overview={
         <div className="space-y-4 text-gray-700">
           <p>
