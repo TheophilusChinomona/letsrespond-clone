@@ -4,7 +4,8 @@ export default function HumanSettlements() {
   return (
     <SectorPage
       title="Disaster, Infrastructure and Human Settlements"
-      color="#ffa034"
+      color="oklch(0.64 0.14 75)"
+      image="/images/sector-settlements.jpg"
       overview={
         <div className="space-y-4 text-gray-700">
           <p>

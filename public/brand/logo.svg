@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56" width="56" height="56" aria-hidden="true" role="img">
+  <title>Let's Respond Toolkit emblem</title>
+  <rect x="2" y="2" width="52" height="52" rx="6" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.55"/>
+  <path d="M12 42 Q20 38 24 32 Q28 22 34 22 Q40 22 44 30" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M34 22 Q34 16 29 14 Q34 13 37 16 Q40 19 38 24" fill="currentColor" opacity="0.9"/>
+  <circle cx="44" cy="14" r="3" fill="currentColor"/>
+</svg>

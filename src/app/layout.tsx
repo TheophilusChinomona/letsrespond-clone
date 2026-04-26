@@ -2,11 +2,13 @@ import type { Metadata } from "next";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import GovBanner from "@/components/GovBanner";
 
 export const metadata: Metadata = {
-  title: "Lets Respond Toolkit — Local Government Climate Change Support Program",
+  title:
+    "Let's Respond Toolkit — Local Government Climate Change Support Programme",
   description:
-    "Provides stakeholders with information and tools to respond to climate change at the local level in South Africa.",
+    "South African government climate-change toolkit: tools, data and guidance for municipalities to integrate climate adaptation into local planning.",
 };
 
 export default function RootLayout({
@@ -29,6 +31,7 @@ export default function RootLayout({
         />
       </head>
       <body className="min-h-screen flex flex-col font-sans">
+        <GovBanner />
         <Header />
         <main className="flex-grow">{children}</main>
         <Footer />

@@ -4,7 +4,8 @@ export default function Agriculture() {
   return (
     <SectorPage
       title="Agriculture"
-      color="#6eba01"
+      color="oklch(0.58 0.14 130)"
+      image="/images/sector-agriculture.jpg"
       overview={
         <div className="space-y-4 text-gray-700">
           <p>

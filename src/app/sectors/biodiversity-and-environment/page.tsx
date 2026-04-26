@@ -4,7 +4,8 @@ export default function Biodiversity() {
   return (
     <SectorPage
       title="Biodiversity and Ecosystems"
-      color="#66655c"
+      color="oklch(0.52 0.10 150)"
+      image="/images/sector-biodiversity.jpg"
       overview={
         <div className="space-y-4 text-gray-700">
           <p>

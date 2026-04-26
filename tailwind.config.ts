@@ -9,46 +9,40 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        // OKLCH palette — earthy, warm, grounded
-        // Cream base with olive-green warmth
-        cream: "oklch(0.94 0.02 110)",
-        "cream-deep": "oklch(0.90 0.03 110)",
-        "cream-dark": "oklch(0.85 0.04 110)",
+        paper: "oklch(0.995 0.003 95)",
+        cream: "oklch(0.97 0.012 95)",
+        "cream-deep": "oklch(0.94 0.014 95)",
 
-        // Forest greens
-        forest: "oklch(0.35 0.06 145)",
-        "forest-light": "oklch(0.45 0.07 145)",
-        "forest-muted": "oklch(0.50 0.05 145)",
+        forest: "oklch(0.34 0.09 150)",
+        "forest-deep": "oklch(0.24 0.08 150)",
+        "forest-light": "oklch(0.52 0.10 150)",
+        "forest-soft": "oklch(0.92 0.03 150)",
 
-        // Earth browns
-        earth: "oklch(0.38 0.04 60)",
-        "earth-warm": "oklch(0.45 0.06 55)",
-        "earth-light": "oklch(0.55 0.05 55)",
+        teal: "oklch(0.48 0.06 195)",
+        "teal-deep": "oklch(0.36 0.06 200)",
 
-        // Warm olive (replaces dark-gray)
-        olive: "oklch(0.42 0.03 110)",
-        "olive-light": "oklch(0.52 0.03 110)",
+        gold: "oklch(0.78 0.13 80)",
+        "gold-deep": "oklch(0.64 0.14 75)",
+        "gold-soft": "oklch(0.95 0.05 85)",
 
-        // Accent: warm amber (replaces orange)
-        amber: "oklch(0.65 0.14 70)",
-        "amber-deep": "oklch(0.55 0.13 65)",
+        earth: "oklch(0.50 0.07 55)",
+        "earth-deep": "oklch(0.38 0.07 50)",
 
-        // Accent: muted teal
-        teal: "oklch(0.55 0.08 185)",
-        "teal-muted": "oklch(0.50 0.06 185)",
+        ink: "oklch(0.18 0.018 240)",
+        muted: "oklch(0.46 0.015 240)",
+        line: "oklch(0.88 0.012 110)",
 
-        // Neutral scale tinted toward olive
         neutral: {
-          50: "oklch(0.97 0.005 110)",
-          100: "oklch(0.93 0.01 110)",
-          200: "oklch(0.87 0.015 110)",
-          300: "oklch(0.78 0.02 110)",
-          400: "oklch(0.65 0.02 110)",
-          500: "oklch(0.55 0.02 110)",
-          600: "oklch(0.45 0.02 110)",
-          700: "oklch(0.38 0.02 110)",
-          800: "oklch(0.30 0.02 110)",
-          900: "oklch(0.22 0.015 110)",
+          50: "oklch(0.98 0.005 240)",
+          100: "oklch(0.95 0.007 240)",
+          200: "oklch(0.90 0.010 240)",
+          300: "oklch(0.80 0.012 240)",
+          400: "oklch(0.65 0.013 240)",
+          500: "oklch(0.52 0.014 240)",
+          600: "oklch(0.42 0.015 240)",
+          700: "oklch(0.32 0.017 240)",
+          800: "oklch(0.22 0.018 240)",
+          900: "oklch(0.14 0.020 240)",
         },
       },
       fontFamily: {
@@ -56,19 +50,17 @@ const config: Config = {
         sans: ["Source Sans 3", "system-ui", "sans-serif"],
       },
       fontSize: {
-        // Modular scale ~1.25
         xs: ["0.75rem", { lineHeight: "1.5" }],
         sm: ["0.875rem", { lineHeight: "1.6" }],
         base: ["1rem", { lineHeight: "1.7" }],
         lg: ["1.125rem", { lineHeight: "1.7" }],
         xl: ["1.25rem", { lineHeight: "1.5" }],
         "2xl": ["1.5rem", { lineHeight: "1.4" }],
-        "3xl": ["clamp(1.75rem, 2vw + 1rem, 2.25rem)", { lineHeight: "1.3" }],
+        "3xl": ["clamp(1.75rem, 2vw + 1rem, 2.25rem)", { lineHeight: "1.25" }],
         "4xl": ["clamp(2rem, 3vw + 1rem, 3rem)", { lineHeight: "1.2" }],
-        "5xl": ["clamp(2.5rem, 4vw + 1rem, 4rem)", { lineHeight: "1.1" }],
+        "5xl": ["clamp(2.5rem, 4vw + 1rem, 3.75rem)", { lineHeight: "1.1" }],
       },
       spacing: {
-        // 4pt scale
         "1": "4px",
         "2": "8px",
         "3": "12px",

@@ -4,7 +4,8 @@ export default function HumanHealth() {
   return (
     <SectorPage
       title="Human Health"
-      color="#e74c3c"
+      color="oklch(0.58 0.12 25)"
+      image="/images/sector-health.jpg"
       overview={
         <div className="space-y-4 text-gray-700">
           <p>

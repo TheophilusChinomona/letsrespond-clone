@@ -4,7 +4,8 @@ export default function CoastalAndMarine() {
   return (
     <SectorPage
       title="Coastal and Marine"
-      color="#2ea3f2"
+      color="oklch(0.55 0.12 230)"
+      image="/images/sector-coastal.jpg"
       overview={
         <div className="space-y-4 text-gray-700">
           <p>
