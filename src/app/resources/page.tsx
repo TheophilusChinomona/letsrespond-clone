@@ -1,5 +1,10 @@
 import Link from "next/link";
 
+export const metadata = {
+  title: "Resources — Lets Respond Toolkit",
+  description: "A range of resources available to assist local government in developing Climate Change Response Plans for South African municipalities.",
+};
+
 const resources = [
   {
     name: "Maps",
@@ -55,17 +60,27 @@ export default function Resources() {
   return (
     <div>
       {/* Hero */}
-      <section className="hero-section">
+      <section className="hero-section hero-section--home">
         <div className="max-w-7xl mx-auto px-4 md:px-6">
           <div className="max-w-2xl">
-            <p className="section-label text-white/50 mb-4">Library</p>
-            <h1 className="font-serif font-bold text-4xl md:text-5xl mb-4 leading-tight">
+            <p className="section-label mb-4" style={{ color: "var(--clr-olive-light)" }}>
+              Library
+            </p>
+            <h1 className="font-serif font-bold text-4xl md:text-5xl mb-4 leading-tight" style={{ color: "var(--clr-forest)" }}>
               Resources
             </h1>
-            <p className="text-lg text-white/80 max-w-xl leading-relaxed">
+            <p className="text-lg leading-relaxed mb-8 max-w-xl" style={{ color: "var(--clr-neutral-600)" }}>
               A range of resources available to assist local government in
               developing Climate Change Response Plans.
             </p>
+            <div className="flex flex-wrap gap-3">
+              <Link href="/climate-change" className="btn-primary">
+                Learn About Climate Change
+              </Link>
+              <Link href="/sectors" className="btn-secondary">
+                Explore Sectors
+              </Link>
+            </div>
           </div>
         </div>
       </section>
@@ -94,12 +109,13 @@ export default function Resources() {
                   className="w-8 h-8 rounded flex items-center justify-center flex-shrink-0 mt-0.5"
                   style={{ backgroundColor: resource.color }}
                 >
-                  <svg
-                    className="w-4 h-4 text-white"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
+                   <svg
+                     className="w-4 h-4 text-white"
+                     fill="none"
+                     stroke="currentColor"
+                     viewBox="0 0 24 24"
+                     aria-hidden="true"
+                   >
                     <path
                       strokeLinecap="round"
                       strokeLinejoin="round"

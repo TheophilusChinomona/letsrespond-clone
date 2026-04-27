@@ -1,5 +1,10 @@
 import Link from "next/link";
 
+export const metadata = {
+  title: "Lets Respond Toolkit Home",
+  description: "Providing South African municipalities with the tools, data, and guidance to integrate climate adaptation into local planning.",
+};
+
 export default function Home() {
   return (
     <div>

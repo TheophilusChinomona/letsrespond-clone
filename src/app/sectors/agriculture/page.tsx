@@ -1,10 +1,15 @@
 import SectorPage from "@/components/SectorPage";
 
+export const metadata = {
+  title: "Agriculture Sector — Lets Respond Toolkit",
+  description: "Climate change impacts on crops, livestock, forestry and food security in South African municipalities.",
+};
+
 export default function Agriculture() {
   return (
     <SectorPage
       title="Agriculture"
-      color="#6eba01"
+       color="var(--clr-forest-light)"
       overview={
         <div className="space-y-4 text-gray-700">
           <p>

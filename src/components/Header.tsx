@@ -26,7 +26,7 @@ export default function Header() {
           {/* Logo — editorial feel */}
           <Link href="/" className="flex items-center gap-3 group">
             <div className="w-10 h-10 md:w-11 md:h-11 border-2 border-white/30 rounded flex items-center justify-center group-hover:border-amber transition-colors">
-              <svg viewBox="0 0 36 36" className="w-6 h-6">
+              <svg viewBox="0 0 36 36" className="w-6 h-6" aria-hidden="true">
                 <circle cx="18" cy="18" r="16" fill="none" stroke="oklch(0.70 0.14 70)" strokeWidth="1.5" />
                 <path d="M11 26 Q18 8 25 26" stroke="oklch(0.70 0.14 70)" strokeWidth="2" fill="none" strokeLinecap="round" />
                 <path d="M9 21 Q18 13 27 21" stroke="oklch(0.70 0.14 70)" strokeWidth="1.5" fill="none" strokeLinecap="round" />
@@ -49,7 +49,7 @@ export default function Header() {
             aria-expanded={mobileMenuOpen}
             aria-label="Toggle navigation"
           >
-            <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
               <path
                 strokeLinecap="round"
                 strokeLinejoin="round"

@@ -1,5 +1,10 @@
 import Link from "next/link";
 
+export const metadata = {
+  title: "Climate Change Maps — Lets Respond Toolkit",
+  description: "Explore sector-specific climate change maps for agriculture, coastal, biodiversity, water, and health sectors in South Africa.",
+};
+
 const mapCategories = [
   {
     name: "Agriculture",
@@ -60,16 +65,26 @@ export default function Maps() {
   return (
     <div>
       {/* Hero */}
-      <section className="hero-section">
+      <section className="hero-section hero-section--home">
         <div className="max-w-7xl mx-auto px-4 md:px-6">
           <div className="max-w-2xl">
-            <p className="section-label text-white/50 mb-4">Cartography</p>
-            <h1 className="font-serif font-bold text-4xl md:text-5xl mb-4 leading-tight">
+            <p className="section-label mb-4" style={{ color: "var(--clr-olive-light)" }}>
+              Cartography
+            </p>
+            <h1 className="font-serif font-bold text-4xl md:text-5xl mb-4 leading-tight" style={{ color: "var(--clr-forest)" }}>
               Maps
             </h1>
-            <p className="text-lg text-white/80 max-w-xl leading-relaxed">
+            <p className="text-lg leading-relaxed mb-8 max-w-xl" style={{ color: "var(--clr-neutral-700)" }}>
               The following maps are available for climate change planning.
             </p>
+            <div className="flex flex-wrap gap-3">
+              <Link href="/resources" className="btn-primary">
+                View Resources
+              </Link>
+              <Link href="/climate-change" className="btn-secondary">
+                Climate Change Overview
+              </Link>
+            </div>
           </div>
         </div>
       </section>
@@ -84,17 +99,19 @@ export default function Maps() {
                 className="py-6 border-t"
                 style={{ borderColor: "var(--clr-neutral-200)" }}
               >
+                <p className="section-label mb-3">MAPS</p>
                 <div className="flex items-center gap-3 mb-4">
                   <div
                     className="w-8 h-8 rounded flex items-center justify-center"
                     style={{ backgroundColor: category.color }}
                   >
-                    <svg
-                      className="w-4 h-4 text-white"
-                      fill="none"
-                      stroke="currentColor"
-                      viewBox="0 0 24 24"
-                    >
+                     <svg
+                       className="w-4 h-4 text-white"
+                       fill="none"
+                       stroke="currentColor"
+                       viewBox="0 0 24 24"
+                       aria-hidden="true"
+                     >
                       <path
                         strokeLinecap="round"
                         strokeLinejoin="round"
@@ -110,6 +127,7 @@ export default function Maps() {
                     {category.name}
                   </h2>
                 </div>
+                <div className="section-accent mb-6" />
                 <ul className="ml-11 space-y-2">
                   {category.maps.map((map) => (
                     <li key={map.href}>

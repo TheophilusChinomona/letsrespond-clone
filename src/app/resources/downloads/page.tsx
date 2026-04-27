@@ -1,20 +1,32 @@
 import Link from "next/link";
 
+export const metadata = {
+  title: "Downloads — Lets Respond Toolkit",
+  description: "Download climate change response plan templates, presentations, and other resources for South African municipalities.",
+};
+
 export default function Downloads() {
   return (
     <div>
       {/* Hero */}
-      <section className="hero-section">
+      <section className="hero-section hero-section--home">
         <div className="max-w-7xl mx-auto px-4 md:px-6">
           <div className="max-w-2xl">
-            <p className="section-label text-white/50 mb-4">Library</p>
-            <h1 className="font-serif font-bold text-4xl md:text-5xl mb-4 leading-tight">
+            <p className="section-label mb-4" style={{ color: "var(--clr-olive-light)" }}>
+              Library
+            </p>
+            <h1 className="font-serif font-bold text-4xl md:text-5xl mb-4 leading-tight" style={{ color: "var(--clr-forest)" }}>
               Downloads
             </h1>
-            <p className="text-lg text-white/80 max-w-xl leading-relaxed">
+            <p className="text-lg leading-relaxed mb-8 max-w-xl" style={{ color: "var(--clr-neutral-700)" }}>
               Response plan templates, presentations, and other resources
               available for download.
             </p>
+            <div className="flex flex-wrap gap-3">
+              <Link href="/resources" className="btn-secondary">
+                View All Resources
+              </Link>
+            </div>
           </div>
         </div>
       </section>

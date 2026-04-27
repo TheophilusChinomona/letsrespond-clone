@@ -1,10 +1,15 @@
 import SectorPage from "@/components/SectorPage";
 
+export const metadata = {
+  title: "Coastal and Marine Sector — Lets Respond Toolkit",
+  description: "Sea level rise, coastal erosion, estuaries and marine ecosystems climate impacts for South African municipalities.",
+};
+
 export default function CoastalAndMarine() {
   return (
     <SectorPage
       title="Coastal and Marine"
-      color="#2ea3f2"
+       color="var(--clr-teal-muted)"
       overview={
         <div className="space-y-4 text-gray-700">
           <p>

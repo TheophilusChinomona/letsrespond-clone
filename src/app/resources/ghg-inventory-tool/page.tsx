@@ -1,20 +1,35 @@
 import Link from "next/link";
 
+export const metadata = {
+  title: "Greenhouse Gas Inventory Tool — Lets Respond Toolkit",
+  description: "Tools for calculating municipal greenhouse gas emissions inventories for South African municipalities.",
+};
+
 export default function GHGInventory() {
   return (
     <div>
       {/* Hero */}
-      <section className="hero-section">
+      <section className="hero-section hero-section--home">
         <div className="max-w-7xl mx-auto px-4 md:px-6">
           <div className="max-w-2xl">
-            <p className="section-label text-white/50 mb-4">Tool</p>
-            <h1 className="font-serif font-bold text-4xl md:text-5xl mb-4 leading-tight">
+            <p className="section-label mb-4" style={{ color: "var(--clr-olive-light)" }}>
+              Tool
+            </p>
+            <h1 className="font-serif font-bold text-4xl md:text-5xl mb-4 leading-tight" style={{ color: "var(--clr-forest)" }}>
               Greenhouse Gas Inventory Tool
             </h1>
-            <p className="text-lg text-white/80 max-w-xl leading-relaxed">
+            <p className="text-lg leading-relaxed mb-8 max-w-xl" style={{ color: "var(--clr-neutral-700)" }}>
               Tools for calculating municipal greenhouse gas emissions
               inventories.
             </p>
+            <div className="flex flex-wrap gap-3">
+              <Link href="/resources" className="btn-primary">
+                View Resources
+              </Link>
+              <Link href="/climate-change" className="btn-secondary">
+                Climate Change Overview
+              </Link>
+            </div>
           </div>
         </div>
       </section>
@@ -42,13 +57,14 @@ export default function GHGInventory() {
               style={{ minHeight: "400px" }}
             >
               <div className="text-center">
-                <svg
-                  className="w-12 h-12 mx-auto mb-3"
-                  style={{ color: "var(--clr-neutral-300)" }}
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                >
+                 <svg
+                   className="w-12 h-12 mx-auto mb-3"
+                   style={{ color: "var(--clr-neutral-300)" }}
+                   fill="none"
+                   stroke="currentColor"
+                   viewBox="0 0 24 24"
+                   aria-hidden="true"
+                 >
                   <path
                     strokeLinecap="round"
                     strokeLinejoin="round"

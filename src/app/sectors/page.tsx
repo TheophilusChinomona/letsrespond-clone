@@ -43,20 +43,25 @@ const sectors = [
   },
 ];
 
+export const metadata = {
+  title: "Climate Change Sectors — Lets Respond Toolkit",
+  description: "Explore sector-specific climate change impacts and adaptation strategies for South African municipalities.",
+};
+
 export default function Sectors() {
   return (
     <div>
       {/* Hero */}
-      <section className="hero-section">
+      <section className="hero-section hero-section--home">
         <div className="max-w-7xl mx-auto px-4 md:px-6">
           <div className="max-w-2xl">
-            <p className="section-label text-white/50 mb-4">
+            <p className="section-label mb-4" style={{ color: "var(--clr-olive-light)" }}>
               Vulnerability assessment
             </p>
-            <h1 className="font-serif font-bold text-4xl md:text-5xl mb-4 leading-tight">
+            <h1 className="font-serif font-bold text-4xl md:text-5xl mb-4 leading-tight" style={{ color: "var(--clr-forest)" }}>
               Sectors
             </h1>
-            <p className="text-lg text-white/80 max-w-xl leading-relaxed">
+            <p className="text-lg leading-relaxed mb-8 max-w-xl" style={{ color: "var(--clr-neutral-700)" }}>
               Climate change impacts different sectors in different ways. Click
               on a sector below to learn more.
             </p>
@@ -102,6 +107,7 @@ export default function Sectors() {
                   fill="none"
                   stroke="currentColor"
                   viewBox="0 0 24 24"
+                  aria-hidden="true"
                 >
                   <path
                     strokeLinecap="round"
