@@ -1,10 +1,15 @@
 import SectorPage from "@/components/SectorPage";
 
+export const metadata = {
+  title: "Human Health Sector — Lets Respond Toolkit",
+  description: "Heat stress, malaria, air quality and health system impacts of climate change for South African municipalities.",
+};
+
 export default function HumanHealth() {
   return (
     <SectorPage
       title="Human Health"
-      color="#e74c3c"
+       color="var(--clr-amber-deep)"
       overview={
         <div className="space-y-4 text-gray-700">
           <p>

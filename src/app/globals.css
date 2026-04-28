@@ -142,6 +142,28 @@ button:focus-visible {
   padding: 64px 0;
 }
 
+/* Home page hero — light variant for readability & visual distinction */
+.hero-section--home {
+  background: linear-gradient(
+    180deg,
+    var(--clr-cream) 0%,
+    var(--clr-cream-deep) 100%
+  );
+  border-bottom: 1px solid var(--clr-neutral-200);
+  color: var(--clr-neutral-700);
+}
+
+/* Light hero: secondary button uses dark text & forest border for contrast */
+.hero-section--home .btn-secondary {
+  color: var(--clr-forest);
+  border-color: var(--clr-forest);
+}
+
+.hero-section--home .btn-secondary:hover {
+  border-color: var(--clr-amber);
+  background-color: oklch(0.40 0.06 145 / 0.08);
+}
+
 /* ── Cards ──────────────────────────────────── */
 
 .feature-card {
@@ -340,7 +362,7 @@ a:not(.site-header a):not(.site-footer a):not(.btn-primary):not(.btn-secondary):
   display: none;
 }
 
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 768px) and (orientation: portrait) {
   .rotate-message {
     display: block;
     background-color: var(--clr-amber);

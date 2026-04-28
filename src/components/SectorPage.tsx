@@ -24,21 +24,31 @@ export default function SectorPage({
     <div>
       {/* ── Hero ───────────────────────────────── */}
       <section
-        className="hero-section"
+        className="hero-section hero-section--home"
         style={{
-          background: `linear-gradient(165deg, ${color} 0%, oklch(0.38 0.04 60) 100%)`,
+          background: `linear-gradient(180deg, var(--clr-cream) 0%, var(--clr-cream-deep) 100%)`,
+          borderBottom: "1px solid var(--clr-neutral-200)",
         }}
       >
         <div className="max-w-7xl mx-auto px-4 md:px-6">
           <div className="max-w-2xl">
-            <p className="section-label text-white/50 mb-4">Sector assessment</p>
-            <h1 className="font-serif font-bold text-4xl md:text-5xl mb-4 leading-tight">
+            <p className="section-label mb-4" style={{ color: "var(--clr-olive-light)" }}>
+              Sector assessment
+            </p>
+            <h1 className="font-serif font-bold text-4xl md:text-5xl mb-4 leading-tight" style={{ color: "var(--clr-forest)" }}>
               {title}
             </h1>
-            <p className="text-lg text-white/80 max-w-xl leading-relaxed">
-              Climate change vulnerability assessment for the{" "}
-              {title.toLowerCase()} sector.
+            <p className="text-lg leading-relaxed mb-8 max-w-xl" style={{ color: "var(--clr-neutral-700)" }}>
+              Climate change vulnerability assessment for the {title.toLowerCase()} sector.
             </p>
+            <div className="flex flex-wrap gap-3">
+              <Link href="/resources" className="btn-primary">
+                View Resources
+              </Link>
+              <Link href="/climate-change" className="btn-secondary">
+                Back to Overview
+              </Link>
+            </div>
           </div>
         </div>
       </section>
@@ -145,23 +155,23 @@ export default function SectorPage({
                     </p>
                   </div>
                 </div>
-                <div className="ml-13 overflow-x-auto">
-                  <table className="data-table">
-                    <thead>
-                      <tr>
-                        <th>Indicator</th>
-                        <th>Description &amp; Key Projection</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {exposureTable.map((row, i) => (
-                        <tr key={i}>
-                          <td className="font-semibold text-sm">{row.indicator}</td>
-                          <td className="text-sm">{row.description}</td>
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
+<div className="ml-13 overflow-x-auto">
+                   <table className="data-table" aria-label={`Exposure indicators for ${title}`}>
+                     <thead>
+                       <tr>
+                         <th>Indicator</th>
+                         <th>Description &amp; Key Projection</th>
+                       </tr>
+                     </thead>
+                     <tbody>
+                       {exposureTable.map((row, i) => (
+                         <tr key={i}>
+                           <td className="font-semibold text-sm">{row.indicator}</td>
+                           <td className="text-sm">{row.description}</td>
+                         </tr>
+                       ))}
+                     </tbody>
+                   </table>
                   <p
                     className="text-xs mt-3 italic"
                     style={{ color: "var(--clr-neutral-500)" }}
@@ -295,13 +305,14 @@ export default function SectorPage({
                 className="flex items-center gap-3 py-3 border-b"
                 style={{ borderColor: "var(--clr-neutral-200)" }}
               >
-                <svg
-                  className="w-4 h-4 flex-shrink-0"
-                  style={{ color: "var(--clr-neutral-400)" }}
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                >
+                 <svg
+                   className="w-4 h-4 flex-shrink-0"
+                   style={{ color: "var(--clr-neutral-400)" }}
+                   fill="none"
+                   stroke="currentColor"
+                   viewBox="0 0 24 24"
+                   aria-hidden="true"
+                 >
                   <path
                     strokeLinecap="round"
                     strokeLinejoin="round"

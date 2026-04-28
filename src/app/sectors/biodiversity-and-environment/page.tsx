@@ -1,10 +1,15 @@
 import SectorPage from "@/components/SectorPage";
 
+export const metadata = {
+  title: "Biodiversity and Environment Sector — Lets Respond Toolkit",
+  description: "Biomes, ecoregions, threatened ecosystems and conservation climate impacts for South African municipalities.",
+};
+
 export default function Biodiversity() {
   return (
     <SectorPage
       title="Biodiversity and Ecosystems"
-      color="#66655c"
+       color="var(--clr-olive)"
       overview={
         <div className="space-y-4 text-gray-700">
           <p>

@@ -1,10 +1,15 @@
 import SectorPage from "@/components/SectorPage";
 
+export const metadata = {
+  title: "Human Settlements Sector — Lets Respond Toolkit",
+  description: "Floods, droughts, infrastructure resilience and settlement planning climate impacts for South African municipalities.",
+};
+
 export default function HumanSettlements() {
   return (
     <SectorPage
       title="Disaster, Infrastructure and Human Settlements"
-      color="#ffa034"
+       color="var(--clr-earth-warm)"
       overview={
         <div className="space-y-4 text-gray-700">
           <p>

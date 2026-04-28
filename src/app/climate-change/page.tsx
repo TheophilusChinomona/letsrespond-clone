@@ -1,20 +1,35 @@
 import Link from "next/link";
 
+export const metadata = {
+  title: "Understanding Climate Change — Lets Respond Toolkit",
+  description: "An introduction to climate change, greenhouse gases and the climate change policy context in South Africa.",
+};
+
 export default function ClimateChange() {
   return (
     <div>
       {/* Hero */}
-      <section className="hero-section">
+      <section className="hero-section hero-section--home">
         <div className="max-w-7xl mx-auto px-4 md:px-6">
           <div className="max-w-2xl">
-            <p className="section-label text-white/50 mb-4">Introduction</p>
-            <h1 className="font-serif font-bold text-4xl md:text-5xl mb-4 leading-tight">
+            <p className="section-label mb-4" style={{ color: "var(--clr-olive-light)" }}>
+              Introduction
+            </p>
+            <h1 className="font-serif font-bold text-4xl md:text-5xl mb-4 leading-tight" style={{ color: "var(--clr-forest)" }}>
               Climate Change
             </h1>
-            <p className="text-lg text-white/80 max-w-xl leading-relaxed">
+            <p className="text-lg leading-relaxed mb-8 max-w-xl" style={{ color: "var(--clr-neutral-700)" }}>
               An introduction to climate change, greenhouse gases and the
               climate change policy context in South Africa.
             </p>
+            <div className="flex flex-wrap gap-3">
+              <Link href="/sectors" className="btn-primary">
+                Explore Sectors
+              </Link>
+              <Link href="/resources" className="btn-secondary">
+                View Resources
+              </Link>
+            </div>
           </div>
         </div>
       </section>
@@ -70,13 +85,14 @@ export default function ClimateChange() {
             {/* Video placeholder */}
             <div className="map-placeholder rounded" style={{ minHeight: "300px" }}>
               <div className="text-center">
-                <svg
-                  className="w-12 h-12 mx-auto mb-3"
-                  style={{ color: "var(--clr-neutral-300)" }}
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                >
+                 <svg
+                   className="w-12 h-12 mx-auto mb-3"
+                   style={{ color: "var(--clr-neutral-300)" }}
+                   fill="none"
+                   stroke="currentColor"
+                   viewBox="0 0 24 24"
+                   aria-hidden="true"
+                 >
                   <path
                     strokeLinecap="round"
                     strokeLinejoin="round"
@@ -129,6 +145,7 @@ export default function ClimateChange() {
                   fill="none"
                   stroke="currentColor"
                   viewBox="0 0 24 24"
+                  aria-hidden="true"
                 >
                   <path
                     strokeLinecap="round"
@@ -212,13 +229,14 @@ export default function ClimateChange() {
                   style={{ minHeight: "350px" }}
                 >
                   <div className="text-center">
-                    <svg
-                      className="w-12 h-12 mx-auto mb-3"
-                      style={{ color: "var(--clr-neutral-300)" }}
-                      fill="none"
-                      stroke="currentColor"
-                      viewBox="0 0 24 24"
-                    >
+                     <svg
+                       className="w-12 h-12 mx-auto mb-3"
+                       style={{ color: "var(--clr-neutral-300)" }}
+                       fill="none"
+                       stroke="currentColor"
+                       viewBox="0 0 24 24"
+                       aria-hidden="true"
+                     >
                       <path
                         strokeLinecap="round"
                         strokeLinejoin="round"

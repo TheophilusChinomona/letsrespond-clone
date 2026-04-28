@@ -1,10 +1,15 @@
 import SectorPage from "@/components/SectorPage";
 
+export const metadata = {
+  title: "Water Sector — Lets Respond Toolkit",
+  description: "Water resources, catchments, hydrology and water security climate impacts for South African municipalities.",
+};
+
 export default function Water() {
   return (
     <SectorPage
       title="Water"
-      color="#2ea3f2"
+       color="var(--clr-teal)"
       overview={
         <div className="space-y-4 text-gray-700">
           <p>

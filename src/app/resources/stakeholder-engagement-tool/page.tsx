@@ -1,20 +1,35 @@
 import Link from "next/link";
 
+export const metadata = {
+  title: "Stakeholder Engagement Tool — Lets Respond Toolkit",
+  description: "Tools and guidelines for effective stakeholder consultation in developing climate change response plans for South African municipalities.",
+};
+
 export default function StakeholderEngagement() {
   return (
     <div>
       {/* Hero */}
-      <section className="hero-section">
+      <section className="hero-section hero-section--home">
         <div className="max-w-7xl mx-auto px-4 md:px-6">
           <div className="max-w-2xl">
-            <p className="section-label text-white/50 mb-4">Guidelines</p>
-            <h1 className="font-serif font-bold text-4xl md:text-5xl mb-4 leading-tight">
+            <p className="section-label mb-4" style={{ color: "var(--clr-olive-light)" }}>
+              Guidelines
+            </p>
+            <h1 className="font-serif font-bold text-4xl md:text-5xl mb-4 leading-tight" style={{ color: "var(--clr-forest)" }}>
               Stakeholder Engagement Tool
             </h1>
-            <p className="text-lg text-white/80 max-w-xl leading-relaxed">
+            <p className="text-lg leading-relaxed mb-8 max-w-xl" style={{ color: "var(--clr-neutral-700)" }}>
               Tools and guidelines for ensuring effective stakeholder
               consultation when developing climate change response plans.
             </p>
+            <div className="flex flex-wrap gap-3">
+              <Link href="/resources" className="btn-primary">
+                View Resources
+              </Link>
+              <Link href="/climate-change" className="btn-secondary">
+                Climate Change Overview
+              </Link>
+            </div>
           </div>
         </div>
       </section>
@@ -95,13 +110,14 @@ export default function StakeholderEngagement() {
               style={{ minHeight: "400px" }}
             >
               <div className="text-center">
-                <svg
-                  className="w-12 h-12 mx-auto mb-3"
-                  style={{ color: "var(--clr-neutral-300)" }}
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                >
+                 <svg
+                   className="w-12 h-12 mx-auto mb-3"
+                   style={{ color: "var(--clr-neutral-300)" }}
+                   fill="none"
+                   stroke="currentColor"
+                   viewBox="0 0 24 24"
+                   aria-hidden="true"
+                 >
                   <path
                     strokeLinecap="round"
                     strokeLinejoin="round"
@@ -142,13 +158,14 @@ export default function StakeholderEngagement() {
                   className="flex items-start gap-3 py-3 border-b"
                   style={{ borderColor: "var(--clr-neutral-200)" }}
                 >
-                  <svg
-                    className="w-4 h-4 flex-shrink-0 mt-0.5"
-                    style={{ color: "var(--clr-neutral-400)" }}
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
+                   <svg
+                     className="w-4 h-4 flex-shrink-0 mt-0.5"
+                     style={{ color: "var(--clr-neutral-400)" }}
+                     fill="none"
+                     stroke="currentColor"
+                     viewBox="0 0 24 24"
+                     aria-hidden="true"
+                   >
                     <path
                       strokeLinecap="round"
                       strokeLinejoin="round"
